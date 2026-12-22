@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f6f8fb">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
 <title>Gtech Store · Android</title>
 <style>
 *{box-sizing:border-box}
@@ -62,7 +62,20 @@ article{border-radius:23px;background:radial-gradient(ellipse at 70% 0,#225ce2,t
 section{margin-top:26px}footer{font-size:12px}.label{gap:5px}
 }
 @media(max-width:370px){.intro .pill{display:none}.copy{padding-inline:17px}.logo{gap:7px}nav .label{font-size:12px}}
+
+form{margin:22px 0 10px;max-width:405px}
+label{display:block;font-size:14px;font-weight:650}
+input{display:block;width:100%;margin:7px 0 12px;padding:14px 12px;border:1px solid #c6ddff;border-radius:12px;color:#082450;font:16px monospace;background:#fff}
+input:focus-visible{outline:3px solid #8bf0ce;outline-offset:2px}
+button{border:0;font:inherit;cursor:pointer;width:100%}
+button:disabled{opacity:.75;cursor:wait}
+output{display:block;font-size:14px;margin-top:10px}
+progress{width:100%;accent-color:#a1f4d7;margin-top:14px}
+#salvar{display:inline-block;text-decoration:underline;font-weight:700;margin-top:10px}
+[hidden]{display:none!important}
+@media(max-width:760px){.art{height:155px}h2{font-size:38px}.copy{padding-top:4px}.lock{text-align:left;justify-content:flex-start}input{font-size:16px}}
 </style>
+<script src="./store.js" defer></script>
 </head>
 <body>
 <header><nav><div class="logo"><svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" fill="#0865f5" rx="13"/><path d="M8 15h26l-2 18H10Z" fill="white"/><path d="M15 17v-5a6 6 0 0 1 12 0v5" fill="none" stroke="#fff" stroke-width="3"/><path d="M26 21a6 6 0 1 0 0 7v-4h-5" fill="none" stroke="#0865f5" stroke-width="2.7"/></svg>Gtech <span>Store</span></div>
@@ -100,14 +113,22 @@ section{margin-top:26px}footer{font-size:12px}.label{gap:5px}
 <div class="eyebrow">Finanças pessoais</div>
 <h2>Saldo Claro</h2>
 <p>Acompanhe seu saldo, organize despesas e consulte relatórios no celular.</p>
-<div class="actions"><a class="button" href="https://github.com/GTech-Sistemas/PRJ-0004-Gtech-Store/releases/download/saldo-claro-1.7/PRJ-0001-Saldo-Claro-1.7.apk"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Baixar APK</a><a href="https://github.com/GTech-Sistemas/PRJ-0004-Gtech-Store/releases">Ver versões ↗</a></div>
-<div class="label lock"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="8" width="14" height="10" rx="2"/><path d="M6 8V6a4 4 0 0 1 8 0v2"/></svg>Requer uma conta GitHub autorizada</div>
+<form method="post" autocomplete="off">
+<label for="codigo">Código de acesso</label>
+<input id="codigo" type="password" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="70" placeholder="Cole o código da Gtech" required>
+<button class="button" type="submit"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Baixar APK</button>
+<progress hidden max="100" aria-label="Download"></progress>
+<output aria-live="polite"></output>
+<a hidden id="salvar" download="Saldo-Claro-1.7.apk">Salvar APK</a>
+<noscript>Ative o JavaScript para baixar o APK.</noscript>
+</form>
+<div class="label lock"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="8" width="14" height="10" rx="2"/><path d="M6 8V6a4 4 0 0 1 8 0v2"/></svg>O código é verificado no seu dispositivo.</div>
 </div>
 </article>
 <section id="ajuda"><h3>Ajuda para instalar</h3>
-<details><summary>Como baixar no Android?</summary><ol><li>Abra o <a href="https://github.com/login">GitHub</a> no navegador do celular e entre com a conta autorizada pela Gtech.</li><li>Volte à loja e toque em <strong>Baixar APK</strong>.</li><li>Abra o arquivo em Downloads e siga as instruções do Android para instalar ou atualizar o aplicativo.</li></ol></details>
-<details><summary>Por que aparece o erro 404?</summary><p>O download é privado. Confira se você entrou na conta certa no mesmo navegador e se consegue abrir <a href="https://github.com/GTech-Sistemas/PRJ-0004-Gtech-Store/releases">Ver versões</a>. Se a página continuar indisponível, peça acesso ao administrador da Gtech.</p></details>
+<details><summary>Como baixar no Android?</summary><ol><li>Cole o código que recebeu da Gtech e toque em <strong>Baixar APK</strong>.</li><li>Aguarde a verificação. Se necessário, toque em <strong>Salvar APK</strong>.</li><li>Abra o arquivo na pasta Downloads e siga as instruções do Android.</li></ol></details>
+<details><summary>Onde consigo meu código?</summary><p>Peça o código à equipe da Gtech. Você pode colar os 26 caracteres com ou sem hífens. Não precisa criar uma conta.</p></details>
 </section>
 </main>
-<footer><span>Gtech Sistemas</span><a class="label" href="https://github.com/GTech-Sistemas/PRJ-0004-Gtech-Store/releases/new">Enviar APK ↗</a></footer>
+<footer><span>Gtech Sistemas</span><a class="label" href="https://github.com/GTech-Sistemas/PRJ-0004-Gtech-Store/releases/new">Área do administrador ↗</a></footer>
 </body></html>
