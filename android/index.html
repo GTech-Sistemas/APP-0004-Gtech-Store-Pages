@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f8fb">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>GTech Transportes · Gtech Store</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f8fb;color:#101e38;font:16px/1.55 system-ui,-apple-system,sans-serif}
+header{background:white;border-bottom:1px solid #e6eaf1}
+nav,main,footer{width:min(1080px,91%);margin:auto}
+nav,footer,.logo,.actions,.label,.button,summary,.intro{display:flex;align-items:center;gap:12px}
+nav,footer,summary,.intro{justify-content:space-between}
+nav{height:80px}
+.logo{letter-spacing:-1.1px;font-weight:800;font-size:23px;gap:9px}
+.logo span{color:#0662ed;font-weight:520;margin-left:-4px}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible{outline:3px solid #ec9027;outline-offset:4px}
+svg{flex:none}
+.label{font-size:14px;font-weight:600;gap:7px}
+nav a:hover,footer a:hover,.actions a:last-child:hover{text-decoration:underline}
+main{padding:46px 0}
+.intro{margin-bottom:22px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(26px,3.4vw,40px);letter-spacing:-1.5px;line-height:1.2}
+.pill{border-radius:24px;background:#e6edf7;color:#365274;padding:7px 14px}
+article{position:relative;isolation:isolate;overflow:hidden;border-radius:30px;background:radial-gradient(ellipse at 83% 100%,#275dd9,transparent 62%),linear-gradient(120deg,#071b46,#0b3eab);color:white}
+.copy{padding:56px 5%;width:56%}
+.eyebrow{letter-spacing:2px;color:#93efde;font-size:12px;font-weight:750;text-transform:uppercase}
+h2{font-size:clamp(44px,6vw,74px);line-height:1.14;letter-spacing:-.055em;margin:10px 0 14px}
+article p{font-size:17px;color:#e2ebff;max-width:385px;text-wrap:pretty}
+.actions{margin:32px 0 20px;gap:24px;flex-wrap:wrap;font-size:15px;font-weight:650}
+.button{background:#a1f4d7;color:#092947;font-size:16px;font-weight:750;border-radius:15px;padding:15px 23px;justify-content:center;transition:.2s}
+.button:hover{background:#c6ffeb;transform:translateY(-2px)}
+.lock{color:#d3e0ff;font-size:13px;font-weight:450}
+.art{position:absolute;width:48%;top:50%;right:0;transform:translateY(-50%);z-index:-1}
+section{margin:36px 0 0}
+h3{font-size:21px;letter-spacing:-.6px;margin-bottom:14px}
+details{background:white;border:1px solid #e0e6ef;border-radius:16px;margin:10px 0}
+summary{padding:20px 24px;list-style:none;cursor:pointer;font-weight:640;letter-spacing:-.25px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';color:#155ed1;font-size:23px;line-height:1}
+details[open] summary:after{content:'−'}
+details p,ol{margin:0;padding:0 24px 22px;color:#465a76;max-width:840px}
+ol{padding-left:46px}
+li+li{margin-top:6px}
+details a{color:#0855c7;text-decoration:underline}
+footer{color:#576982;padding:22px 0 36px;border-top:1px solid #dde4ed;font-size:14px}
+@media(max-width:760px){
+nav{height:68px}.logo{font-size:20px}.logo svg{width:34px}
+main{padding:28px 0}.intro{margin-bottom:16px}
+.art{position:static;transform:none;width:100%;height:208px;display:block;margin:6px auto -10px}
+article{border-radius:23px;background:radial-gradient(ellipse at 70% 0,#225ce2,transparent 65%),#081f50}
+.copy{padding:10px 24px 28px;width:auto}
+.actions{margin:22px 0 16px;gap:14px;justify-content:center}
+.button{width:100%}article p{font-size:15px}.lock{justify-content:center;text-align:center;font-size:12px}
+.pill{padding:6px 10px;font-size:12px}summary{padding:18px;font-size:15px}
+section{margin-top:26px}footer{font-size:12px}.label{gap:5px}
+}
+@media(max-width:370px){.intro .pill{display:none}.copy{padding-inline:17px}.logo{gap:7px}nav .label{font-size:12px}}
+
+form{margin:22px 0 10px;max-width:405px}
+label{display:block;font-size:14px;font-weight:650}
+input{display:block;width:100%;margin:7px 0 12px;padding:14px 12px;border:1px solid #c6ddff;border-radius:12px;color:#082450;font:16px monospace;background:#fff}
+input:focus-visible{outline:3px solid #8bf0ce;outline-offset:2px}
+button{border:0;font:inherit;cursor:pointer;width:100%}
+button:disabled{opacity:.75;cursor:wait}
+output{display:block;font-size:14px;margin-top:10px}
+progress{width:100%;accent-color:#a1f4d7;margin-top:14px}
+#salvar{display:inline-block;text-decoration:underline;font-weight:700;margin-top:10px}
+[hidden]{display:none!important}
+@media(max-width:760px){.art{height:155px}h2{font-size:38px}.copy{padding-top:4px}.lock{text-align:left;justify-content:flex-start}input{font-size:16px}}
+</style>
+<script src="./store.js" defer></script>
+</head>
+<body>
+<header><nav><div class="logo"><svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" fill="#0865f5" rx="13"/><path d="M8 15h26l-2 18H10Z" fill="white"/><path d="M15 17v-5a6 6 0 0 1 12 0v5" fill="none" stroke="#fff" stroke-width="3"/><path d="M26 21a6 6 0 1 0 0 7v-4h-5" fill="none" stroke="#0865f5" stroke-width="2.7"/></svg>Gtech <span>Store</span></div>
+<a class="label" href="#ajuda"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="8.5"/><path d="M7.5 7a2.5 2.5 0 1 1 4 2q-1.5 1-1.5 2.7m0 1.8V15"/></svg>Ajuda</a></nav></header>
+<main>
+<div class="intro"><h1>Aplicativos</h1><span class="label pill"><svg width="19" height="17" viewBox="0 0 24 20" fill="currentColor" aria-hidden="true"><path d="M1 17a11 11 0 0 1 22 0M7 8 4 3m13 5 3-5" stroke="currentColor" stroke-width="1.5"/><g fill="white"><circle cx="7" cy="13" r="1.2"/><circle cx="17" cy="13" r="1.2"/></g></svg>Android</span></div>
+<article>
+<svg class="art" viewBox="0 0 500 410" aria-hidden="true">
+<circle cx="254" cy="208" r="186" fill="#dfedff"/>
+<path d="M42 311H460" stroke="#98bdef" stroke-width="5" stroke-linecap="round"/>
+<rect x="72" y="106" width="234" height="161" rx="16" fill="#155eda"/>
+<path d="M314 159h54q12 0 18 10l46 70v43H314z" fill="#052d68"/>
+<path d="M335 177h35l32 52h-67z" fill="#9ee8ff"/>
+<path d="M64 278h366" stroke="#072a5d" stroke-width="24" stroke-linecap="round"/>
+<g fill="#eef6ff" stroke="#142849" stroke-width="19"><circle cx="132" cy="284" r="28"/><circle cx="361" cy="284" r="28"/></g>
+<text x="188" y="201" fill="white" text-anchor="middle" font-size="46" font-family="sans-serif" font-weight="700">GTech</text></svg>
+<div class="copy">
+<div class="eyebrow">Acesso restrito</div>
+<h2>GTech Transportes</h2>
+<p>APK para validação em modo local. Use dados de teste.</p>
+<form method="post" autocomplete="off">
+<label for="codigo">Código de acesso</label>
+<input id="codigo" type="password" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="70" placeholder="Cole o código da Gtech" required>
+<button class="button" type="submit"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Baixar APK</button>
+<progress hidden max="100" aria-label="Download"></progress>
+<output aria-live="polite"></output>
+<a hidden id="salvar" download="GTech-Transportes.apk">Salvar APK</a>
+<noscript>Ative o JavaScript para baixar o APK.</noscript>
+</form>
+<div class="label lock"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="8" width="14" height="10" rx="2"/><path d="M6 8V6a4 4 0 0 1 8 0v2"/></svg>O código é verificado no seu dispositivo.</div>
+</div>
+</article>
+<section id="ajuda"><h3>Ajuda para instalar</h3>
+<details><summary>Como baixar no Android?</summary><ol><li>Cole o código que recebeu da Gtech e toque em <strong>Baixar APK</strong>.</li><li>Aguarde a verificação. Se necessário, toque em <strong>Salvar APK</strong>.</li><li>Abra o arquivo na pasta Downloads e siga as instruções do Android.</li></ol></details>
+<details><summary>Onde consigo meu código?</summary><p>Peça o código à equipe da Gtech. Você pode colar os 26 caracteres com ou sem hífens. Não precisa criar uma conta.</p></details>
+</section>
+</main>
+<footer><span>Gtech Sistemas</span><a class="label" href="https://github.com/GTech-Sistemas/PRJ-0004-Gtech-Store/releases/new">Área do administrador ↗</a></footer>
+</body></html>
